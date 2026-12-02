@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaVungle",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaVungle",
@@ -13,7 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.7.2"),
+        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.8.0"),
     ],
     targets: [
         .target(
@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaVungle",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaVungle.zip",
-            checksum: "d7634e8cfe84df95812d5ac4ced13b1c2d82cb48d7290fefa904004843d20a3d"
+            url: "https://github.com/adiscope/AdiscopeMediaVungle-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaVungle.xcframework.zip",
+            checksum: "b79efdfd0f2048b55fa7085eb9fc181f67b87572d6bca5de96d7236592d0f16c"
         ),
     ]
 )
